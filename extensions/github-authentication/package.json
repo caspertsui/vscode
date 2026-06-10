@@ -38,7 +38,7 @@
     "watch": "gulp watch-extension:github-authentication"
   },
   "dependencies": {
-    "uuid": "^3.3.3",
+    "uuid": "^14.0.0",
     "vscode-extension-telemetry": "0.1.1",
     "vscode-nls": "^4.1.2"
   },
